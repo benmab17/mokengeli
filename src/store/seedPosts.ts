@@ -1,0 +1,38 @@
+﻿export const seedPosts = [
+  {
+    id: "p1",
+    type: "video",
+    videoUri: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    caption: "Bouchons sur l’axe principal, avance très lente.",
+    category: "INFO",
+    username: "jules.m",
+    quartier: "Limete",
+    likes: 54,
+    stars: 9,
+    shares: 6,
+  },
+  {
+    id: "p2",
+    type: "audio",
+    audioUri: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+    caption: "Coupure d’eau signalée. Réserve recommandée.",
+    category: "ALERTE",
+    username: "lina.n",
+    quartier: "Masina",
+    likes: 128,
+    stars: 36,
+    shares: 12,
+  },
+  {
+    id: "p3",
+    type: "image",
+    imageUri: "https://picsum.photos/1080/1920",
+    caption: "Marché central dégagé ce matin.",
+    category: "INFO",
+    username: "kin_vibration",
+    quartier: "Gombe",
+    likes: 41,
+    stars: 7,
+    shares: 2,
+  }
+];
